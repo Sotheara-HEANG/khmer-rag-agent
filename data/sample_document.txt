@@ -1,0 +1,25 @@
+Khmer document search workshop
+Sample handout / ឯកសារគំរូសម្រាប់សិក្ខាសាលាស្វែងរកឯកសារខ្មែរ
+
+The Institute of Technology of Cambodia is a public university in Phnom Penh.
+It offers engineering and science programmes, including Applied Mathematics
+and Statistics.
+
+វិទ្យាស្ថានបច្ចេកវិទ្យាកម្ពុជា ជាគ្រឹះស្ថានឧត្តមសិក្សាសាធារណៈមួយនៅរាជធានីភ្នំពេញ។ វិទ្យាស្ថាននេះផ្តល់ការបណ្តុះបណ្តាលផ្នែកវិស្វកម្ម និងវិទ្យាសាស្ត្រ រួមទាំងគណិតវិទ្យាអនុវត្ត និងស្ថិតិ។
+
+This project builds a document agent for Khmer documents. A scanned page is
+read by an OCR model, the text is split into small chunks, and each
+chunk is embedded with a Khmer-capable embedding model. When a user asks a
+question, the most relevant chunks are retrieved and cited by page.
+
+គម្រោងនេះជួយអ្នកប្រើស្វែងរកព័ត៌មានក្នុងឯកសារខ្មែរ។ ប្រព័ន្ធប្រើបច្ចេកវិទ្យា OCR ដើម្បីអានអត្ថបទពីទំព័រដែលបានស្កេន។ បន្ទាប់មក ប្រព័ន្ធបែងចែកអត្ថបទជាផ្នែកតូចៗ ដើម្បីងាយស្រួលស្វែងរក។
+
+នៅពេលអ្នកប្រើសួរសំណួរ ប្រព័ន្ធស្វែងរកផ្នែកដែលពាក់ព័ន្ធបំផុត រួចបង្ហាញឈ្មោះឯកសារ និងលេខទំព័រ។ អ្នកប្រើអាចបើកឯកសារដើមដើម្បីផ្ទៀងផ្ទាត់ព័ត៌មាន។ ប្រសិនបើទំព័រដែលបានស្កេនមិនច្បាស់ អ្នកប្រើគួរស្កេនទំព័រនោះឡើងវិញ។
+
+Workshop exercise (fictional)
+Use a public document for the demonstration. Check the retrieved passages against the original page. Record any recognition errors in your notes.
+
+លំហាត់អនុវត្តសម្រាប់សិក្ខាសាលាគំរូ
+សិក្ខាសាលាគំរូចាប់ផ្តើមនៅម៉ោងប្រាំបួនព្រឹក ក្នុងបន្ទប់លេខ ២០៣។ សិក្ខាកាមម្នាក់ៗត្រូវយកកុំព្យូទ័រយួរដៃមួយគ្រឿងមកចូលរួម។ សម្រាប់លំហាត់ដំបូង សូមជ្រើសរើសឯកសារសាធារណៈមួយ ហើយរៀបចំសំណួរចំនួនប្រាំជាភាសាខ្មែរ។ កុំប្រើឯកសារដែលមានព័ត៌មានផ្ទាល់ខ្លួន។
+
+នៅចុងបញ្ចប់នៃលំហាត់ សូមកត់ត្រាកំហុសក្នុងការអានអត្ថបទ ហើយប្រៀបធៀបលទ្ធផលស្វែងរកជាមួយឯកសារដើម។ សិក្ខាកាមត្រូវប្រគល់របាយការណ៍ជាទម្រង់ PDF មុនម៉ោងបួនរសៀល។

@@ -1,0 +1,52 @@
+[
+  {
+    "question": "តើវិទ្យាស្ថានបច្ចេកវិទ្យាកម្ពុជាស្ថិតនៅទីណា?",
+    "expected_page": 1,
+    "expected_answer_contains": "រាជធានីភ្នំពេញ"
+  },
+  {
+    "question": "តើវិទ្យាស្ថាននេះផ្តល់ការបណ្តុះបណ្តាលផ្នែកអ្វីខ្លះ?",
+    "expected_page": 1,
+    "expected_answer_contains": "វិស្វកម្ម និងវិទ្យាសាស្ត្រ"
+  },
+  {
+    "question": "តើប្រព័ន្ធប្រើបច្ចេកវិទ្យាអ្វីដើម្បីអានទំព័រដែលបានស្កេន?",
+    "expected_page": 1,
+    "expected_answer_contains": "OCR"
+  },
+  {
+    "question": "តើប្រព័ន្ធបែងចែកអត្ថបទយ៉ាងដូចម្តេចដើម្បីងាយស្រួលស្វែងរក?",
+    "expected_page": 1,
+    "expected_answer_contains": "ផ្នែកតូចៗ"
+  },
+  {
+    "question": "តើប្រព័ន្ធបង្ហាញព័ត៌មានអ្វីខ្លះសម្រាប់ផ្ទៀងផ្ទាត់លទ្ធផល?",
+    "expected_page": 1,
+    "expected_answer_contains": "ឈ្មោះឯកសារ និងលេខទំព័រ"
+  },
+  {
+    "question": "បើទំព័រដែលបានស្កេនមិនច្បាស់ តើអ្នកប្រើគួរធ្វើអ្វី?",
+    "expected_page": 1,
+    "expected_answer_contains": "ស្កេនទំព័រនោះឡើងវិញ"
+  },
+  {
+    "question": "តើសិក្ខាសាលាគំរូចាប់ផ្តើមនៅម៉ោងប៉ុន្មាន?",
+    "expected_page": 1,
+    "expected_answer_contains": "ប្រាំបួនព្រឹក"
+  },
+  {
+    "question": "តើសិក្ខាកាមត្រូវយកអ្វីមកចូលរួម?",
+    "expected_page": 1,
+    "expected_answer_contains": "កុំព្យូទ័រយួរដៃ"
+  },
+  {
+    "question": "តើសិក្ខាកាមត្រូវរៀបចំសំណួរចំនួនប៉ុន្មានសម្រាប់លំហាត់ដំបូង?",
+    "expected_page": 1,
+    "expected_answer_contains": "សំណួរចំនួនប្រាំ"
+  },
+  {
+    "question": "តើសិក្ខាកាមត្រូវប្រគល់របាយការណ៍ជាទម្រង់អ្វី?",
+    "expected_page": 1,
+    "expected_answer_contains": "PDF"
+  }
+]

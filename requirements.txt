@@ -1,0 +1,7 @@
+sentence-transformers>=5.2,<6
+numpy>=1.26
+pypdf>=5
+pypdfium2>=4.30
+Pillow>=10
+tesserocr>=2.13
+datasets>=3

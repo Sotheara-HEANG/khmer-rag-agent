@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local data and indexes (not for publishing)
+storage/
+index/
+data/khmer_qa_*.jsonl
+data/*.jsonl
+*.sqlite3
+*.traineddata
+
+# Environment / secrets
+.env
+.env.*
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
